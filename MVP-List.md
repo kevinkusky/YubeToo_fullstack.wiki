@@ -11,20 +11,20 @@ YubeToo is a clone of the popular video hosting, streaming, and media site Youtu
 * Visitors will be able to create and account to become users.
 * Users will be able to log in, log out, and delete their accounts.
 
-### 3.  Content Creation (Date: TBD)
+### 3.  Video CRUD (Date: TBD)
 * Users will be able to upload and remove content to their own page.
 * All content a User uploads will be individually searchable.
 * All content a User uploads will be collectively found on a users homepage.
 * Upon deletion of an account, all content a User has uploaded will also be removed.
 
-### 4.  Searching (Date: TBD)
-* All pages will always have a search bar available.
-* Both user accounts and videos will be searchable.
-
-### 5.  Comments (Date: TBD)
+### 4.  Comments (Date: TBD)
 * Users will be able to comment on both other videos as well as their own.
 * All comments will be linked to the comment-author's account.
 * A User may edit or delete a comment they have posted.
+
+### 5.  Searching (Date: TBD)
+* All pages will always have a search bar available.
+* Both user accounts and videos will be searchable.
 
 ### 6.  Likes (Date: TBD)
 * Users will be able to either like or dislike videos.
