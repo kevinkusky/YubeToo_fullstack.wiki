@@ -46,6 +46,8 @@
 | Column          | Datatype   |additional information|
 | :---            |    :----:  |         ---:         |
 | id              | int        | primary key          |
-| type            | string     |_'like'/'dislike'_; allow null|
+| like type       | string     |_'like'/'dislike'_; allow null|
+| like concerns   | string     |_'comment'/'video'_; allow null|
 | video id        | integer    | indexed              |
+| comment id      | integer    | indexed              |
 | liker id        | integer    | indexed              |
