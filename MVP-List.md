@@ -22,14 +22,14 @@ YubeToo is a clone of the popular video hosting, streaming, and media site Youtu
 * All comments will be linked to the comment-author's account.
 * A User may edit or delete a comment they have posted.
 
-### 5.  Searching (Date: TBD)
-* All pages will always have a search bar available.
-* Both user accounts and videos will be searchable.
-
-### 6.  Likes (Date: TBD)
+### 5.  Likes (Date: TBD)
 * Users will be able to either like or dislike videos.
 * Users will be able to either like or dislike comments.
 * Users will be able to unselect either a like or dislike they have made.
+
+### 6.  Searching (Date: TBD)
+* All pages will always have a search bar available.
+* Both user accounts and videos will be searchable.
 
 ### 7.  README and Production (Date: TBD)
 
