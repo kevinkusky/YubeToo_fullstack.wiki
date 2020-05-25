@@ -6,7 +6,7 @@ YubeToo is a clone of the popular video hosting, streaming, and media site Youtu
 ### 1.  Hosting (Date: TBD)
 * The clone will be hosted via Heroku.
 
-### 2.  User Accessability (Date: TBD)
+### 2.  User Accessibility (Date: TBD)
 * Visitors to the site will only be able to search videos, watch videos, and view comments.
 * Visitors will be able to create and account to become users.
 * Users will be able to log in, log out, and delete their accounts.
