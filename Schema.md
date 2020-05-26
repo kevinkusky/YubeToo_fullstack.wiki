@@ -1,6 +1,6 @@
 # Database Schema
 
-*** not null constraints placed unless otherwise noted ***
+*** not-null constraints placed unless otherwise noted ***
 
 ### Users
 
@@ -8,9 +8,11 @@
 | :---            |    :----:  |         ---:         |
 | id              | integer    | primary key          |
 | username        | string     | indexed, unique      |
-| email address   | string     | ***                  |
-| password digest | string     | ***                  |
-| session token   | string     | indexed              |
+| email_address   | string     | ***                  |
+| password_digest | string     | ***                  |
+| session_token   | string     | indexed              |
+| created_at      | datetime   | ***                  |
+| updated_at      | datetime   | ***                  |
 
 
 ### Videos
@@ -19,13 +21,10 @@
 | :---            |    :----:  |         ---:         |
 | id              | int        | primary key          |
 | title           | string     | ***                  |
-| url             | string     | unique, indexed      |
-| creator id      | integer    | indexed              |
-| created at      | datetime   | indexed              |
-| _playlist id_   | _string_   | ***                  |
-| _num likes_     | _integer_  | ***                  |
-| _num dislikes_  | _integer_  | ***                  |
-| _ratio_         | _string_   | ***                  |
+| creator_id      | integer    | indexed              |
+| _playlist_id_   | _string_   | allow null           |
+| created_at      | datetime   | ***                  |
+| updated_at      | datetime   | ***                  |
 
 
 ### Comments
@@ -34,11 +33,10 @@
 | :---            |    :----:  |         ---:         |
 | id              | int        | primary key          |
 | body            | string     | ***                  |
-| video id        | integer    | indexed              |
-| author id       | integer    | indexed              |
-| _num likes_     | _integer_  | ***                  |
-| _num dislikes_  | _integer_  | ***                  |
-| _ratio_         | _string_   | ***                  |
+| video_id        | integer    | indexed              |
+| author_id       | integer    | indexed              |
+| created_at      | datetime   | ***                  |
+| updated_at      | datetime   | ***                  |
 
 
 ### Likes
@@ -46,8 +44,8 @@
 | Column          | Datatype   |additional information|
 | :---            |    :----:  |         ---:         |
 | id              | int        | primary key          |
-| like type       | string     |_'like'/'dislike'_; allow null|
-| like concerns   | string     |_'comment'/'video'_; allow null|
-| video id        | integer    | indexed              |
-| comment id      | integer    | indexed              |
-| liker id        | integer    | indexed              |
+| likeable_type   | references | polymorphic          |
+| likeable_id     | references | polymorphic; indexed |
+| liker_id        | integer    | indexed              |
+| created_at      | datetime   | ***                  |
+| updated_at      | datetime   | ***                  |
