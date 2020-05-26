@@ -1,6 +1,6 @@
 ## MVP Listing
 
-YubeToo is a clone of the popular video hosting, streaming, and media site Youtube.
+YubeToo is a clone of the popular video hosting, streaming, and media site YouTube.
 
  
 ### 1.  Hosting (Date: TBD)
@@ -13,6 +13,9 @@ YubeToo is a clone of the popular video hosting, streaming, and media site Youtu
 
 ### 3.  Video CRUD (Date: TBD)
 * Users will be able to upload and remove content to their own page.
+* Users will be able to delete as well as edit videos they have posted.
+* Any given video will display the following:
+     * the video itself, the username of the 'creator', the number of 'likes'/'dislikes', and a 'watch count'.
 * All content a User uploads will be individually searchable.
 * All content a User uploads will be collectively found on a users homepage.
 * Upon deletion of an account, all content a User has uploaded will also be removed.
@@ -30,6 +33,9 @@ YubeToo is a clone of the popular video hosting, streaming, and media site Youtu
 ### 6.  Searching (Date: TBD)
 * All pages will always have a search bar available.
 * Both user accounts and videos will be searchable.
+     * accounts by username or email.
+     * videos by username, video title, and user optionally-selected 'category tags'.
+          * search results returned in order of most 'views'.
 
 ### 7.  README and Production (Date: TBD)
 
