@@ -15,7 +15,7 @@ YubeToo is a clone of the popular video hosting, streaming, and media site YouTu
 * Users will be able to upload and remove content to their own page.
 * Users will be able to delete as well as edit videos they have posted.
 * Any given video will display the following:
-     * the video itself, the username of the 'creator', the number of 'likes'/'dislikes', and a 'watch count'.
+     * the video itself, the username of the 'creator', the number of 'likes'/'dislikes', and 'views'.
 * All content a User uploads will be individually searchable.
 * All content a User uploads will be collectively found on a users homepage.
 * Upon deletion of an account, all content a User has uploaded will also be removed.
