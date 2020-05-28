@@ -21,6 +21,7 @@
 | :---            |    :----:  |         ---:         |
 | id              | integer    | primary key          |
 | title           | string     | ***                  |
+| description     | string     | ***                  |
 | creator_id      | integer    | indexed              |
 | view_count      | integer    | indexed              |
 | _playlist_id_   | _string_   | allow null           |
