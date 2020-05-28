@@ -11,7 +11,7 @@
 _The Below routes will render our components while our nav and side bars remain static._
 
 * /
-* /watch/:videoid
+* /watch/videos/:videoid
     * VideoComponent (Show)
         * CommentsComponent (Index)
 * /videos/:id/:comment_id/edit
