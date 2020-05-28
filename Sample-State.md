@@ -22,6 +22,7 @@
             30: {
                 id: 30,
                 title: 'Does it Rhyme with Orange',
+                description: 'Spoiler! It does not!',
                 views: 1000,
                 commentIds: [13, 39],
                 likeCount: 129,
@@ -30,6 +31,7 @@
             34: {
                 id: 34,
                 title: 'New Hot Dance',
+                description: 'Two cool for toc tik',
                 views: 4,
                 commentIds: [21, 18, 54],
                 likeCount: 2,
